@@ -1,5 +1,5 @@
 {
-  "name": "tongyi-wanx-mcp-server",
+  "name": "@iflow-mcp/tongyi-wanx-mcp-server",
   "version": "1.1.0",
   "description": "通义万相 MCP 服务器",
   "type": "module",
@@ -17,6 +17,7 @@
     "inspector": "npx @modelcontextprotocol/inspector node dist/index.js"
   },
   "dependencies": {
+    "@cfworker/json-schema": "^4.1.1",
     "@modelcontextprotocol/sdk": "^1.9.0",
     "axios": "^1.8.4",
     "zod": "^3.21.4"
